@@ -6,7 +6,7 @@ theme = 'gallery'
   quality=70
   defaultTheme = 'light'
   [params.socialIcons]
-    instagram = "https://www.instagram.com/luigimariniphoto"
+#    instagram = "https://www.instagram.com/luigimariniphoto"
     email = "mailto:luigi.marini.photo@gmail.com"
 #    mastodon = "test"
 #    pixelfed = "https://www.gram.social/luigimarini"
