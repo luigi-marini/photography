@@ -3,7 +3,7 @@ description:
  Feel free to share the link to these albums with others. If you have any requests, questions, or feedback, please send me a [message](/photography/contact).
 
 keywords: [Oxford, Street, Sport]
-title: 'Summer Eights, Oxford, May 2026'
+title: 'Rowing'
 # menus: "main"
 # list pages require at least one image to be displayed.
 # resources:
