@@ -5,7 +5,7 @@ date: '2026-12-04'
 draft: false
 private: false
 resources:
-  - src: 2026-12-04-111903-Luigi-Marini-3072x2051.webp
+  - src: 2026-12-04-102207-luigi-marini-3072x2051.webp
     params:
       cover: true
 ---
