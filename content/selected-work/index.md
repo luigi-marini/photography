@@ -2,7 +2,7 @@
 date: '2026-06-01'
 draft: false
 title: 'Selected Works'
-description: 'A quick series with a sample of my photographs and interests.'
+description: 'A sample of my photographs and interests in a quick series.'
 featured: false
 private: false
 weight: 1
